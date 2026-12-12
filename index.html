@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEW YEAR FASHION — Yangi Yil Kiyim-Kechak Internet-Do‘koni</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Qor yog'ishi animatsiyasi -->
+    <canvas id="snowCanvas"></canvas>
+
+    <!-- Yuqori aksiya tasmasi -->
+    <div class="top-promo-bar">
+        <div class="container promo-inner">
+            <span>🎄 YANGI YIL AKSIYASI: 500 000 so‘mdan yuqori xaridlarga BEPUL YETKAZIB BERISH!</span>
+            <div class="promo-countdown">
+                <span>Chegirma tugashiga:</span>
+                <strong id="countdownTimer">18d : 04s : 13m</strong>
+            </div>
+        </div>
+    </div>
+
+    <!-- Asosiy Navigatsiya Paneli -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="brand-logo" data-page="home">
+                <span class="logo-tree">🎄</span>
+                <div class="logo-text">
+                    <span class="logo-title">NEW YEAR <span class="gold-text">FASHION</span></span>
+                    <span class="logo-sub">PREMIUM WINTER COLLECTION</span>
+                </div>
+            </a>
+
+            <!-- Qidiruv paneli -->
+            <div class="search-wrapper">
+                <input type="text" id="globalSearchInput" placeholder="Mahsulot nomi bo‘yicha qidirish (masalan: palto, sviter, kurtka)...">
+                <button id="globalSearchBtn" aria-label="Qidirish"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            <!-- Tezkor harakat tugmalari -->
+            <div class="header-actions">
+                <button class="action-btn" data-page="favorites" title="Sevimlilar">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="badge" id="favCountBadge">0</span>
+                    <span class="action-label">Sevimlilar</span>
+                </button>
+                <button class="action-btn" data-page="cart" title="Savatcha">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="badge gold-badge" id="cartCountBadge">0</span>
+                    <span class="action-label">Savatcha</span>
+                </button>
+                <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Menyu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Sahifalar menyusi -->
+        <nav class="main-nav" id="mainNav">
+            <div class="container">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link active" data-page="home">Bosh sahifa</a></li>
+                    <li><a href="#" class="nav-link" data-page="women">Ayollar kiyimlari</a></li>
+                    <li><a href="#" class="nav-link" data-page="men">Erkaklar kiyimlari</a></li>
+                    <li><a href="#" class="nav-link" data-page="kids">Bolalar kiyimlari</a></li>
+                    <li><a href="#" class="nav-link sale-link" data-page="sale">🔥 Chegirmalar</a></li>
+                    <li><a href="#" class="nav-link" data-page="favorites">Sevimlilar</a></li>
+                    <li><a href="#" class="nav-link" data-page="cart">Savatcha</a></li>
+                    <li><a href="#" class="nav-link" data-page="checkout">Buyurtma berish</a></li>
+                    <li><a href="#" class="nav-link" data-page="about">Biz haqimizda</a></li>
+                    <li><a href="#" class="nav-link" data-page="contact">Aloqa</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Asosiy Kontent Qismi -->
+    <main id="appContent">
+        <!-- 1. BOSH SAHIFA -->
+        <section id="page-home" class="page-section active">
+            <!-- Katta Yangi Yil Banneri -->
+            <div class="hero-banner">
+                <div class="hero-decor-lights">
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="container hero-grid">
+                    <div class="hero-content">
+                        <span class="hero-tag">✨ YANGI YIL KOLLEKSIYASI 2026–2027</span>
+                        <h1>🎄 YANGI YIL CHEGIRMALARI — <span class="gold-highlight">50% GACHA!</span></h1>
+                        <p>Bayram kechalari va qishki sayrlar uchun maxsus yaratilgan premium kolleksiya. Ayollar, erkaklar va bolalar uchun 120 dan ortiq eksklyuziv liboslar bir joyda.</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary" data-page="sale">Chegirmalarni ko‘rish <i class="fa-solid fa-arrow-right"></i></button>
+                            <button class="btn btn-outline-light" data-page="women">Kolleksiyani ochish</button>
+                        </div>
+                        <div class="hero-stats">
+                            <div><strong>120+</strong><span>Eksklyuziv modellar</span></div>
+                            <div><strong>-50%</strong><span>Bayram chegirmalari</span></div>
+                            <div><strong>24/7</strong><span>Tezkor yetkazish</span></div>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="hero-card-showcase">
+                            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Yangi yil kolleksiyasi">
+                            <div class="floating-discount-badge">
+                                <span>YANGI YIL</span>
+                                <strong>-50%</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Asosiy Kategoriyalar Kartochkalari -->
+            <div class="container section-block">
+                <div class="section-header">
+                    <h2>Kategoriyalar bo‘yicha tanlang</h2>
+                    <p>Butun oila a’zolari uchun zamonaviy va issiq qishki liboslar</p>
+                </div>
+                <div class="category-cards-grid">
+                    <div class="cat-banner-card" data-page="women">
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Ayollar kiyimlari">
+                        <div class="cat-overlay">
+                            <span class="cat-count">45 ta mahsulot</span>
+                            <h3>AYOLLAR UCHUN</h3>
+                            <p>Paltolar, bayram ko‘ylaklari, kurtkalar va aksessuarlar</p>
+                            <span class="cat-link">Ko‘rish <i class="fa-solid fa-chevron-right"></i></span>
+                        </div>
+                    </div>
+                    <div class="cat-banner-card" data-page="men">
+                        <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=800&q=80" alt="Erkaklar kiyimlari">
+                        <div class="cat-overlay">
+                            <span class="cat-count">45 ta mahsulot</span>
+                            <h3>ERKAKLAR UCHUN</h3>
+                            <p>Klassik kostyumlar, qishki kurtkalar, sviter va poyabzallar</p>
+                            <span class="cat-link">Ko‘rish <i class="fa-solid fa-chevron-right"></i></span>
+                        </div>
+                    </div>
+                    <div class="cat-banner-card" data-page="kids">
+                        <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=800&q=80" alt="Bolalar kiyimlari">
+                        <div class="cat-overlay">
+                            <span class="cat-count">30 ta mahsulot</span>
+                            <h3>BOLALAR UCHUN</h3>
+                            <p>Issiq kombinezonlar, bayram liboslari va kurtkalar</p>
+                            <span class="cat-link">Ko‘rish <i class="fa-solid fa-chevron-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Maxsus Takliflar Banneri -->
+            <div class="container section-block">
+                <div class="special-offers-grid">
+                    <div class="offer-box offer-red">
+                        <div>
+                            <span class="offer-tag">MAXSUS TAKLIF</span>
+                            <h3>🎁 Yangi Yil Sovg‘a To‘plamlari</h3>
+                            <p>Sharf, qo‘lqop va sviterlar maxsus bayram qadoqlarida</p>
+                            <button class="btn btn-white-sm" id="filterGiftsBtn">Sovg‘alarni ko‘rish</button>
+                        </div>
+                        <div class="offer-icon">🎁</div>
+                    </div>
+                    <div class="offer-box offer-green">
+                        <div>
+                            <span class="offer-tag">YANGI KELGANLAR</span>
+                            <h3>❄️ Qishki Yangi Kolleksiya</h3>
+                            <p>Eng so‘nggi urfdagi issiq kurtka va paltolar yetib keldi</p>
+                            <button class="btn btn-gold-sm" id="filterNewArrivalsBtn">Yangilarini ko‘rish</button>
+                        </div>
+                        <div class="offer-icon">❄️</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bosh sahifadagi vitrina bo'limlari -->
+            <div class="container section-block">
+                <div class="showcase-tabs">
+                    <button class="tab-btn active" data-home-tab="all">Barcha mahsulotlar (120)</button>
+                    <button class="tab-btn" data-home-tab="discount">🔥 Chegirmadagi mahsulotlar</button>
+                    <button class="tab-btn" data-home-tab="bestseller">⭐ Eng ko‘p sotilganlar</button>
+                    <button class="tab-btn" data-home-tab="new">✨ Yangi kelganlar</button>
+                    <button class="tab-btn" data-home-tab="gift">🎁 Yangi yil sovg‘alari</button>
+                </div>
+
+                <!-- Kengaytirilgan Qidiruv va Filtrlash Paneli -->
+                <div class="filter-bar-container">
+                    <div class="filter-group">
+                        <label for="filterCategory"><i class="fa-solid fa-layer-group"></i> Kategoriya:</label>
+                        <select id="filterCategory">
+                            <option value="all">Barcha kategoriyalar</option>
+                            <option value="women">Ayollar kiyimlari</option>
+                            <option value="men">Erkaklar kiyimlari</option>
+                            <option value="kids">Bolalar kiyimlari</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="filterSubcategory"><i class="fa-solid fa-tags"></i> Bo‘lim:</label>
+                        <select id="filterSubcategory">
+                            <option value="all">Barcha bo‘limlar</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="filterSize"><i class="fa-solid fa-ruler"></i> O‘lcham:</label>
+                        <select id="filterSize">
+                            <option value="all">Barcha o‘lchamlar</option>
+                            <option value="XS">XS</option>
+                            <option value="S">S</option>
+                            <option value="M">M</option>
+                            <option value="L">L</option>
+                            <option value="XL">XL</option>
+                            <option value="XXL">XXL</option>
+                            <option value="3-4 yosh">3-4 yosh</option>
+                            <option value="5-6 yosh">5-6 yosh</option>
+                            <option value="7-8 yosh">7-8 yosh</option>
+                            <option value="9-10 yosh">9-10 yosh</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="filterColor"><i class="fa-solid fa-palette"></i> Rang:</label>
+                        <select id="filterColor">
+                            <option value="all">Barcha ranglar</option>
+                            <option value="Qora">Qora</option>
+                            <option value="Qizil">Qizil</option>
+                            <option value="Yashil">Yashil</option>
+                            <option value="Oq">Oq</option>
+                            <option value="Oltin">Oltin</option>
+                            <option value="Ko‘k">Ko‘k</option>
+                            <option value="Jigarrang">Jigarrang</option>
+                            <option value="Kulrang">Kulrang</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="sortSelect"><i class="fa-solid fa-arrow-up-wide-short"></i> Saralash:</label>
+                        <select id="sortSelect">
+                            <option value="default">Standart tartib</option>
+                            <option value="price-asc">Eng arzon mahsulotlar</option>
+                            <option value="price-desc">Eng qimmat mahsulotlar</option>
+                            <option value="discount">Chegirma foizi bo‘yicha</option>
+                            <option value="popular">Mashhur mahsulotlar</option>
+                        </select>
+                    </div>
+                    <button class="btn-reset-filters" id="resetFiltersBtn" title="Filtrlarni tozalash">
+                        <i class="fa-solid fa-rotate-left"></i> Tozalash
+                    </button>
+                </div>
+
+                <div class="results-meta">
+                    <span id="productsCountText">Jami 120 ta mahsulot topildi</span>
+                </div>
+
+                <!-- Mahsulotlar Setkasi -->
+                <div class="products-grid" id="homeProductsGrid"></div>
+
+                <!-- Sahifalash (Pagination) -->
+                <div class="pagination-controls" id="homePagination"></div>
+            </div>
+        </section>
+
+        <!-- 2, 3, 4, 5. KATEGORIYA VA CHEGIRMALAR SAHIFASI (Dinamik) -->
+        <section id="page-catalog" class="page-section">
+            <div class="catalog-banner" id="catalogBanner">
+                <div class="container">
+                    <span class="catalog-tag" id="catalogTag">KOLLEKSIYA</span>
+                    <h1 id="catalogTitle">Ayollar Kiyimlari</h1>
+                    <p id="catalogSubtitle">Eng sara bayram va qishki modellar</p>
+                </div>
+            </div>
+            <div class="container section-block">
+                <!-- Ichki kategoriya chiplari -->
+                <div class="subcat-pills" id="catalogSubcatPills"></div>
+
+                <!-- Filtr paneli -->
+                <div class="filter-bar-container">
+                    <div class="filter-group">
+                        <label>O‘lcham:</label>
+                        <select id="catFilterSize">
+                            <option value="all">Barcha o‘lchamlar</option>
+                            <option value="XS">XS</option>
+                            <option value="S">S</option>
+                            <option value="M">M</option>
+                            <option value="L">L</option>
+                            <option value="XL">XL</option>
+                            <option value="XXL">XXL</option>
+                            <option value="3-4 yosh">3-4 yosh</option>
+                            <option value="5-6 yosh">5-6 yosh</option>
+                            <option value="7-8 yosh">7-8 yosh</option>
+                            <option value="9-10 yosh">9-10 yosh</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Rang:</label>
+                        <select id="catFilterColor">
+                            <option value="all">Barcha ranglar</option>
+                            <option value="Qora">Qora</option>
+                            <option value="Qizil">Qizil</option>
+                            <option value="Yashil">Yashil</option>
+                            <option value="Oq">Oq</option>
+                            <option value="Oltin">Oltin</option>
+                            <option value="Ko‘k">Ko‘k</option>
+                            <option value="Jigarrang">Jigarrang</option>
+                            <option value="Kulrang">Kulrang</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Saralash:</label>
+                        <select id="catSortSelect">
+                            <option value="default">Standart</option>
+                            <option value="price-asc">Eng arzon mahsulotlar</option>
+                            <option value="price-desc">Eng qimmat mahsulotlar</option>
+                            <option value="discount">Chegirmadagi mahsulotlar</option>
+                            <option value="popular">Mashhur mahsulotlar</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="results-meta">
+                    <span id="catalogCountText">0 ta mahsulot</span>
+                </div>
+                <div class="products-grid" id="catalogProductsGrid"></div>
+            </div>
+        </section>
+
+        <!-- 6. SEVIMLILAR SAHIFASI -->
+        <section id="page-favorites" class="page-section">
+            <div class="container section-block">
+                <div class="page-title-bar">
+                    <h1><i class="fa-solid fa-heart text-red"></i> Sevimli Mahsulotlarim</h1>
+                    <p>Sizga yoqqan va saqlab qo‘yilgan bayramona liboslar ro‘yxati</p>
+                </div>
+                <div class="products-grid" id="favoritesGrid"></div>
+                <div class="empty-state" id="emptyFavoritesState" style="display: none;">
+                    <div class="empty-icon">💝</div>
+                    <h3>Sevimlilar ro‘yxati hozircha bo‘sh</h3>
+                    <p>Yoqqan mahsulotlaringizdagi yurakcha belgisini bosib, ularni shu yerga saqlashingiz mumkin.</p>
+                    <button class="btn btn-primary" data-page="home">Xaridni boshlash</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. SAVATCHA SAHIFASI -->
+        <section id="page-cart" class="page-section">
+            <div class="container section-block">
+                <div class="page-title-bar">
+                    <h1><i class="fa-solid fa-bag-shopping text-green"></i> Mening Savatcham</h1>
+                    <p>Tanlangan mahsulotlar miqdorini o‘zgartiring yoki buyurtmani rasmiylashtiring</p>
+                </div>
+
+                <div class="cart-layout" id="cartContentLayout">
+                    <div class="cart-items-list" id="cartItemsContainer"></div>
+
+                    <div class="cart-summary-card">
+                        <h3>Buyurtma xulosasi</h3>
+                        <div class="summary-row">
+                            <span>Mahsulotlar soni:</span>
+                            <strong id="summaryTotalQty">0 dona</strong>
+                        </div>
+                        <div class="summary-row">
+                            <span>Asl narxi:</span>
+                            <span id="summaryOriginalPrice" class="strike-muted">0 so‘m</span>
+                        </div>
+                        <div class="summary-row discount-row">
+                            <span>Yangi yil chegirmasi:</span>
+                            <strong id="summaryDiscountSaved">-0 so‘m</strong>
+                        </div>
+                        <div class="summary-row">
+                            <span>Yetkazib berish:</span>
+                            <strong id="summaryDeliveryFee" class="text-green">Bepul</strong>
+                        </div>
+                        <hr>
+                        <div class="summary-total">
+                            <span>Jami to‘lov:</span>
+                            <strong id="summaryFinalPrice">0 so‘m</strong>
+                        </div>
+                        <button class="btn btn-primary btn-block" id="proceedToCheckoutBtn">
+                            Buyurtma berishga o‘tish <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                        <button class="btn btn-outline-dark btn-block" id="clearCartBtn">
+                            Savatchani tozalash
+                        </button>
+                    </div>
+                </div>
+
+                <div class="empty-state" id="emptyCartState" style="display: none;">
+                    <div class="empty-icon">🛍️</div>
+                    <h3>Savatchangiz hozircha bo‘sh</h3>
+                    <p>Yangi yil chegirmalaridan foydalanib, o‘zingiz va yaqinlaringiz uchun ajoyib kiyimlar tanlang!</p>
+                    <button class="btn btn-primary" data-page="home">Katalogga o‘tish</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. BUYURTMA BERISH SAHIFASI -->
+        <section id="page-checkout" class="page-section">
+            <div class="container section-block">
+                <div class="page-title-bar">
+                    <h1>🎄 Buyurtmani Rasmiylashtirish</h1>
+                    <p>Ma’lumotlaringizni kiriting va buyurtmangizni tasdiqlang</p>
+                </div>
+
+                <div class="checkout-layout">
+                    <form id="checkoutForm" class="checkout-form-card">
+                        <h3>Yetkazib berish ma’lumotlari</h3>
+                        <div class="form-group">
+                            <label for="customerName">Ism va familiya *</label>
+                            <input type="text" id="customerName" required placeholder="Masalan: Azizbek Karimov">
+                        </div>
+                        <div class="form-group">
+                            <label for="customerPhone">Telefon raqami *</label>
+                            <input type="tel" id="customerPhone" required placeholder="+998 90 123 45 67">
+                        </div>
+                        <div class="form-group">
+                            <label for="customerAddress">Yetkazib berish manzili *</label>
+                            <textarea id="customerAddress" rows="3" required placeholder="Shahar, tuman, ko‘cha nomi va uy/xonadon raqami"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="paymentMethod">To‘lov turi</label>
+                            <select id="paymentMethod">
+                                <option value="Naqd pul (yetkazib berilganda)">Naqd pul (yetkazib berilganda)</option>
+                                <option value="Click / Payme / Uzum Bank">Click / Payme / Uzum Bank</option>
+                                <option value="Uzcard / Humo karta orqali">Uzcard / Humo karta orqali</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="orderNotes">Qo‘shimcha izoh (ixtiyoriy)</label>
+                            <input type="text" id="orderNotes" placeholder="Kuryer uchun eslatma yoki sovg‘a qadoqlash bo‘yicha istak">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block btn-lg">
+                            <i class="fa-solid fa-check-circle"></i> Buyurtmani tasdiqlash
+                        </button>
+                    </form>
+
+                    <div class="checkout-order-review">
+                        <h3>Tanlangan mahsulotlar</h3>
+                        <div id="checkoutItemsList" class="checkout-items-scroll"></div>
+                        <hr>
+                        <div class="summary-total">
+                            <span>Umumiy summa:</span>
+                            <strong id="checkoutTotalAmount">0 so‘m</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. BIZ HAQIMIZDA SAHIFASI -->
+        <section id="page-about" class="page-section">
+            <div class="container section-block">
+                <div class="about-hero-card">
+                    <div class="about-text">
+                        <span class="hero-tag">BIZNING HIKOYAMIZ</span>
+                        <h1>NEW YEAR FASHION — Bayramona Uslub va Yuqori Sifat</h1>
+                        <p><strong>NEW YEAR FASHION</strong> — bu qish fasli va Yangi yil bayramlarining sehrli ruhini zamonaviy moda bilan uyg‘unlashtirgan premium onlayn kiyim-kechak do‘koni. Bizning maqsadimiz — har bir oila a’zosiga sifatli, issiq va bejirim kiyimlarni qulay narxlarda taqdim etishdir.</p>
+                        <p>Kolleksiyamizdagi 120 dan ortiq mahsulotlar tabiiy matolar, zamonaviy bichim va bayramona ranglar uyg‘unligida tanlab olingan.</p>
+                        <div class="about-features">
+                            <div class="feature-item">
+                                <i class="fa-solid fa-gem"></i>
+                                <h4>Premium Sifat</h4>
+                                <p>100% sertifikatlangan matolar va puxta tikuv</p>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fa-solid fa-truck-fast"></i>
+                                <h4>Tezkor Yetkazish</h4>
+                                <p>O‘zbekiston bo‘ylab 24 soat ichida yetkazib berish</p>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fa-solid fa-gift"></i>
+                                <h4>Bayramona Qadoq</h4>
+                                <p>Har bir buyurtma maxsus Yangi yil qutisida</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="NEW YEAR FASHION do‘koni">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. ALOQA SAHIFASI -->
+        <section id="page-contact" class="page-section">
+            <div class="container section-block">
+                <div class="page-title-bar">
+                    <h1>Biz Bilan Bog‘laning</h1>
+                    <p>Savollaringiz bormi? Mutaxassislarimiz sizga mamnuniyat bilan yordam berishadi</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info-cards">
+                        <div class="info-card">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <h4>Manzilimiz</h4>
+                            <p>Toshkent shahri, Amir Temur shoh ko‘chasi, 108-uy (Yangi Yil Savdo Markazi, 2-qavat)</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <h4>Telefon raqamlarimiz</h4>
+                            <p>+998 (71) 200-20-26<br>+998 (90) 999-20-27</p>
+                        </div>
+                        <div class="info-card">
+                            <i class="fa-solid fa-clock"></i>
+                            <h4>Ish vaqti</h4>
+                            <p>Har kuni: 09:00 dan 23:00 gacha (dam olish kunlarisiz)</p>
+                        </div>
+                    </div>
+                    <form id="contactForm" class="contact-form-card">
+                        <h3>Xabar yuborish</h3>
+                        <div class="form-group">
+                            <label>Ismingiz</label>
+                            <input type="text" required placeholder="Ismingizni kiriting">
+                        </div>
+                        <div class="form-group">
+                            <label>Telefon yoki Email</label>
+                            <input type="text" required placeholder="+998 90 ... yoki email@mail.uz">
+                        </div>
+                        <div class="form-group">
+                            <label>Xabaringiz</label>
+                            <textarea rows="4" required placeholder="Savol yoki taklifingizni yozing..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Xabarni yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MAHSULOT BATAFSIL MA'LUMOT MODALI -->
+    <div class="modal-backdrop" id="productModal">
+        <div class="modal-dialog product-detail-modal">
+            <button class="modal-close" id="closeProductModal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body-grid" id="productModalBody"></div>
+        </div>
+    </div>
+
+    <!-- BUYURTMA MUVAFFAQIYATLI TASDIQLANDI MODALI -->
+    <div class="modal-backdrop" id="orderSuccessModal">
+        <div class="modal-dialog success-modal">
+            <div class="success-confetti">🎉🎄✨</div>
+            <div class="success-check"><i class="fa-solid fa-check"></i></div>
+            <h2>Buyurtmangiz muvaffaqiyatli qabul qilindi!</h2>
+            <p id="orderSuccessMessage">Operatorimiz tez orada siz bilan bog‘lanadi.</p>
+            <div class="order-receipt-box" id="orderReceiptDetails"></div>
+            <button class="btn btn-primary btn-block" id="closeSuccessModalBtn">Xaridni davom ettirish</button>
+        </div>
+    </div>
+
+    <!-- Bildirishnoma (Toast) -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">🎄 NEW YEAR <span class="gold-text">FASHION</span></div>
+                <p>Yangi yil bayramiga bag‘ishlangan eng yirik premium kiyim-kechak onlayn do‘koni. Sifat, uslub va bayramona kayfiyat!</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Kategoriyalar</h4>
+                <ul>
+                    <li><a href="#" data-page="women">Ayollar kiyimlari</a></li>
+                    <li><a href="#" data-page="men">Erkaklar kiyimlari</a></li>
+                    <li><a href="#" data-page="kids">Bolalar kiyimlari</a></li>
+                    <li><a href="#" data-page="sale">Yangi yil chegirmalari</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Mijozlar uchun</h4>
+                <ul>
+                    <li><a href="#" data-page="about">Biz haqimizda</a></li>
+                    <li><a href="#" data-page="contact">Aloqa markazi</a></li>
+                    <li><a href="#" data-page="favorites">Sevimli mahsulotlar</a></li>
+                    <li><a href="#" data-page="cart">Savatcha va buyurtma</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Aloqa ma’lumotlari</h4>
+                <p><i class="fa-solid fa-phone"></i> +998 (71) 200-20-26</p>
+                <p><i class="fa-solid fa-envelope"></i> info@newyearfashion.uz</p>
+                <p><i class="fa-solid fa-location-dot"></i> Toshkent sh., Amir Temur 108</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 NEW YEAR FASHION. Barcha huquqlar himoyalangan. Yangi Yilingiz Muborak Bo‘lsin! 🎄</p>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
